@@ -1,0 +1,13 @@
+# AI Chatbot - Python Dependencies
+# Standard library only — no pip installs required for core chatbot.
+# Optional: install these for extended features.
+
+# For GUI version (optional)
+# tkinter  ← built into Python
+
+# For web version (optional)
+# flask==3.0.0
+
+# For NLP enhancement (optional)
+# nltk==3.8.1
+# scikit-learn==1.4.0

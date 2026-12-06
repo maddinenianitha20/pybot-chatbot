@@ -1,0 +1,28 @@
+=======================================================
+  🤖 Welcome to PyBot — Python AI Chatbot
+=======================================================
+  Type 'help' to see what I can do.
+  Type 'quit' or 'bye' to exit.
+
+You: hello
+PyBot: Hello! 👋 How can I assist you today?
+
+You: hey what time is it
+PyBot: ⏰ The current time is 03:05 AM.
+
+You: 2+3*4
+PyBot: 🔢 The answer is: 14
+
+You: (2+3)*4
+PyBot: 🔢 The answer is: 20
+
+You: 5/0
+PyBot: ❌ Division by zero is undefined!
+
+You: tell me a joke
+PyBot: Why did the developer go broke? Because he used up all his cache! 💸
+
+You: bye
+PyBot: Bye! Feel free to chat anytime.
+
+[Session: 14 messages | 0s]
