@@ -43,4 +43,7 @@ PyBot: 🔢 The answer is: 100
 
 You: bye
 PyBot: Goodbye! Have a wonderful day! 😊
+
 ```
+## Output
+![PyBot output](output.jpeg)
